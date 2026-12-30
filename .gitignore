@@ -1,0 +1,29 @@
+# Local secrets and user configuration
+config.json
+.env
+.env.*
+
+# Codex backups and runtime logs
+/backups/
+/logs/
+*.bak
+
+# Archives and packaging outputs
+*.zip
+/dist/
+/build/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

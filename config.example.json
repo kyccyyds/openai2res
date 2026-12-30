@@ -1,0 +1,18 @@
+{
+  "_comment": "Codex API Proxy 配置模板 / Copy this file to config.json and fill in your values",
+  "_author": "杨可铭 (嘉兴南湖学院) / Yang Keming (Jiaxing Nanhu University)",
+  "_email": "ykm946b@gmail.com",
+  "_license": "AGPL-3.0-only (https://github.com/kyccyyds/openai2res)",
+  "_说明_local_port": "本地监听端口 / Local proxy port (default: 8080)",
+  "local_port": 8080,
+  "_说明_target_base_url": "目标 API 基础地址（不含 /chat/completions）/ Target API base URL",
+  "target_base_url": "https://api.example.com/v1",
+  "_说明_api_key": "目标 API 密钥 / Target API key (keep config.json private, never commit it)",
+  "api_key": "sk-your-api-key-here",
+  "_说明_target_model": "目标模型名称（强制替换）/ Target model name (forced replacement)",
+  "target_model": "your-model-name",
+  "_说明_tools_mode": "工具模式: emulate=模拟(推荐) | convert=转换 | remove=移除 | pass_through=透传",
+  "tools_mode": "emulate",
+  "_说明_enable_logging": "日志记录: true=启用 | false=关闭(默认)",
+  "enable_logging": false
+}
